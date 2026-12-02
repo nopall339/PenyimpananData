@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.PenyimpananData" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#A5B4FC</item>
+        <item name="colorOnPrimary">#1E1B4B</item>
+        <item name="colorPrimaryContainer">#3730A3</item>
+        <item name="colorOnPrimaryContainer">#E0E7FF</item>
+        <item name="colorSurface">#1B1E27</item>
+        <item name="colorOnSurface">#E5E7EB</item>
+        <item name="colorSurfaceVariant">#262A36</item>
+        <item name="colorOnSurfaceVariant">#9CA3AF</item>
+        <item name="colorOutline">#3B4150</item>
+        <item name="android:colorBackground">#0F1117</item>
+        <item name="android:statusBarColor">#0F1117</item>
+        <item name="android:navigationBarColor">#0F1117</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
